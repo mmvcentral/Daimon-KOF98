@@ -1,0 +1,68 @@
+; CNS files describe constants (basic data) and states (each action).
+; Very important as it is the heart of the character.
+;---------------------------------------------------------------------------
+;---------------------------------------------------------------------------
+; Basic data section
+[Data]
+life              = 1000    ; Maximum life gauge value
+power             = 3000    ; Power gauge max (default 3000 = Lv.3)
+attack            = 100     ; Attack power percentage (default 100%)
+defence           = 100     ; Defense power percentage (default 100%)
+fall.defence_up   = 0       ; Temporarily increased defense when downed
+liedown.time      = 50      ; Time from knockdown to get-up
+airjuggle         = 30      ; Juggle point limit
+sparkno           = 1       ; Default hit spark number
+guard.sparkno     = 40      ; Default guard spark number
+KO.echo           = 0       ; Echo on KO voice (0=no, 1=yes)
+volume            = 0       ; Character volume, 255 is max
+intpersistindex   = 9       ; Var can carry over to next round (min=0, max=59)
+floatpersistindex = 30      ; FVar can carry over to next round (min=0, max=39)
+
+;---------------------------------------------------------------------------
+; Size settings
+[Size]
+xscale           = 1        ; Character image horizontal scale
+yscale           = 1        ; Character image vertical scale
+ground.front     = 15       ; Character width (ground front)
+ground.back      = 16       ; Character width (ground back)
+air.front        = 11       ; Character width (air front)
+air.back         = 12       ; Character width (air back)
+height           = 60       ; Character height for jumping over opponent
+attack.dist      = 230      ; Min distance for opponent to enter guard stance
+proj.attack.dist = 100      ; Min distance for projectiles to trigger guard
+proj.doscale     = 0        ; xscale/yscale affect projectiles (0=no, 1=yes)
+head.pos         = -3, -113 ; Head coordinates for BindToTarget
+mid.pos          = 0, -74   ; Body center coordinates for BindToTarget
+shadowoffset     = 0        ; Shadow vertical position
+draw.offset      = 0,0      ; Character draw position (X, Y)
+
+;---------------------------------------------------------------------------
+; Movement speed settings
+[Velocity]
+walk.fwd     = 2.4          ; Forward walk speed
+walk.back    = -2.4         ; Backward walk speed
+run.fwd      = 5.5, 0       ; Forward run speed (X, Y)
+run.back     = -9,-4.2      ; Backward run speed (X, Y)
+jump.neu     = 0,-10        ; Neutral jump velocity (X, Y)
+jump.fwd     = 2.6          ; Forward jump speed
+jump.back    = -2.6         ; Backward jump speed
+
+;---------------------------------------------------------------------------
+; Movement settings
+[Movement]
+airjump.num     = 0         ; Number of air jumps
+airjump.height  = 35        ; Minimum height for air jump
+yaccel          = .55       ; Gravity (vertical fall acceleration)
+stand.friction  = .85       ; Standing friction coefficient
+crouch.friction = .82       ; Crouching friction coefficient
+
+;---------------------------------------------------------------------------
+; Victory messages (MUGEN 1.0+ only)
+[ja.Quotes]
+victory1 = "甘いぞ・・・・！"
+victory2 = "浅い・・・・！"
+victory3 = "うむ・・・・！"
+victory4 = "これが答えだ・・・・！"
+;victory5 = "御指南の数々、今後の糧といたします！"
+
+; Leave at least one blank line below!
